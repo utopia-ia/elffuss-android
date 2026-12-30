@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 UtopiaIA -->
+<resources>
+    <color name="brand">#303752</color>
+    <color name="icon_background">#FFFFFF</color>
+</resources>

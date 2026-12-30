@@ -1,0 +1,42 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 UtopiaIA
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.elffuss.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.elffuss.app'
+        minSdk 29
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    buildTypes {
+        release {
+            // Nothing is shrunk or obfuscated: what is in this repo is what is in the APK.
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // No opaque dependency block inside the APK: the dependency list is this file.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+}
+
+dependencies {
+    // Google's Trusted Web Activity helper (Apache-2.0).
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}

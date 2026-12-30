@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.elffuss.app",
+      "sha256_cert_fingerprints": [
+        "55:CC:CA:FC:66:17:74:DD:12:21:CA:1C:2C:3C:18:AA:28:09:6C:34:6D:83:C0:D7:A3:B3:45:AE:11:FF:4D:83"
+      ]
+    }
+  }
+]
