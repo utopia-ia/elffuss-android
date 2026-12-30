@@ -2,7 +2,7 @@
 # Copyright (c) 2026 UtopiaIA
 #
 # Builds the unsigned release APK from every commit. The APK in Releases is
-# this exact file plus our signature (v2/v3 only), so every entry inside it
+# this exact file plus our signature (APK Signature Scheme v3), so every entry inside it
 # can be compared with the artifact below.
 
 name: build

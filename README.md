@@ -17,8 +17,8 @@ Everything that goes into the APK is in this repository, and you can check every
    obfuscated.
 2. **The build.** GitHub Actions builds the unsigned APK from every commit. The log and the APK are public in the
    [Actions tab](https://github.com/utopia-ia/elffuss-android/actions).
-3. **The signature.** Each release is that same CI build plus our signature (APK Signature Scheme v2 and v3), so
-   every file inside the released APK is byte for byte the one CI built:
+3. **The signature.** Each release is that same CI build plus our signature (APK Signature Scheme v3), so every file
+   inside the released APK is byte for byte the one CI built:
 
    ```sh
    apksigner verify --print-certs elffuss.apk
@@ -33,6 +33,12 @@ Everything that goes into the APK is in this repository, and you can check every
 4. **The link to the site.** Chrome only opens the app full screen if elffuss.com vouches for it, and it does with
    the same fingerprint at [elffuss.com/.well-known/assetlinks.json](https://elffuss.com/.well-known/assetlinks.json)
    (a copy is in [`web/assetlinks.json`](web/assetlinks.json)).
+
+## Permissions
+
+None. The app asks Android for no internet, storage, camera, microphone or location access: Chrome does the work,
+under the permissions you already gave it. The only entry in the manifest is androidx's internal
+`DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`, which only this app itself can hold.
 
 ## Build it yourself
 
